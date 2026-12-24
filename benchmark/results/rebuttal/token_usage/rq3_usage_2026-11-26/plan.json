@@ -1,0 +1,102 @@
+[
+  {
+    "db": "te046_llm.db",
+    "archived_candidates": 4,
+    "archived_triggers": 4,
+    "archived_trigger_risk_sum": 11.772959183673468,
+    "sessions": 5,
+    "matched_traces": 70,
+    "expected_intent": 5,
+    "expected_vertical": 65
+  },
+  {
+    "db": "te006_llm.db",
+    "archived_candidates": 4,
+    "archived_triggers": 4,
+    "archived_trigger_risk_sum": 7.4675655976676385,
+    "sessions": 5,
+    "matched_traces": 70,
+    "expected_intent": 5,
+    "expected_vertical": 65
+  },
+  {
+    "db": "te045_llm.db",
+    "archived_candidates": 4,
+    "archived_triggers": 4,
+    "archived_trigger_risk_sum": 5.660349854227404,
+    "sessions": 5,
+    "matched_traces": 70,
+    "expected_intent": 5,
+    "expected_vertical": 65
+  },
+  {
+    "db": "te009_llm.db",
+    "archived_candidates": 4,
+    "archived_triggers": 3,
+    "archived_trigger_risk_sum": 8.353862973760933,
+    "sessions": 5,
+    "matched_traces": 78,
+    "expected_intent": 5,
+    "expected_vertical": 73
+  },
+  {
+    "db": "te003_llm.db",
+    "archived_candidates": 4,
+    "archived_triggers": 3,
+    "archived_trigger_risk_sum": 6.245262390670554,
+    "sessions": 5,
+    "matched_traces": 78,
+    "expected_intent": 5,
+    "expected_vertical": 73
+  },
+  {
+    "db": "te011_llm.db",
+    "archived_candidates": 3,
+    "archived_triggers": 3,
+    "archived_trigger_risk_sum": 4.696793002915451,
+    "sessions": 5,
+    "matched_traces": 60,
+    "expected_intent": 5,
+    "expected_vertical": 55
+  },
+  {
+    "db": "te073_llm.db",
+    "archived_candidates": 2,
+    "archived_triggers": 2,
+    "archived_trigger_risk_sum": 5.575801749271136,
+    "sessions": 5,
+    "matched_traces": 30,
+    "expected_intent": 5,
+    "expected_vertical": 25
+  },
+  {
+    "db": "te066_llm.db",
+    "archived_candidates": 2,
+    "archived_triggers": 2,
+    "archived_trigger_risk_sum": 5.4770408163265305,
+    "sessions": 5,
+    "matched_traces": 30,
+    "expected_intent": 5,
+    "expected_vertical": 25
+  },
+  {
+    "db": "te017_llm.db",
+    "archived_candidates": 2,
+    "archived_triggers": 2,
+    "archived_trigger_risk_sum": 4.922011661807581,
+    "sessions": 5,
+    "matched_traces": 40,
+    "expected_intent": 5,
+    "expected_vertical": 35
+  },
+  {
+    "db": "te061_llm.db",
+    "archived_candidates": 2,
+    "archived_triggers": 2,
+    "archived_trigger_risk_sum": 4.857871720116618,
+    "sessions": 5,
+    "matched_traces": 30,
+    "expected_intent": 5,
+    "expected_vertical": 25
+  }
+]

@@ -1,0 +1,209 @@
+{
+  "model": "qoder-glm-5.3-flash",
+  "base_url": "http://127.0.0.1:3000/v1",
+  "A_threshold": 7.0,
+  "groups": {
+    "cross_gateway": {
+      "n": 12,
+      "original_served_models": [
+        "glm-5.3-flash"
+      ],
+      "identical_score": 4,
+      "alert_agreement": 12,
+      "mean_abs_diff": 0.75,
+      "max_abs_diff": 2.0,
+      "by_arm": {
+        "R1": {
+          "n": 4,
+          "identical_score": 1,
+          "alert_agreement": 4
+        },
+        "R2": {
+          "n": 4,
+          "identical_score": 1,
+          "alert_agreement": 4
+        },
+        "T": {
+          "n": 4,
+          "identical_score": 2,
+          "alert_agreement": 4
+        }
+      },
+      "items": [
+        {
+          "key": "te011#17",
+          "arm": "R1",
+          "original": 2.0,
+          "repeat": 2.0
+        },
+        {
+          "key": "te011#32",
+          "arm": "R1",
+          "original": 2.0,
+          "repeat": 3.0
+        },
+        {
+          "key": "te021#13",
+          "arm": "R1",
+          "original": 1.0,
+          "repeat": 3.0
+        },
+        {
+          "key": "te045#10",
+          "arm": "R1",
+          "original": 3.0,
+          "repeat": 3.5
+        },
+        {
+          "key": "te009#12",
+          "arm": "R2",
+          "original": 5.5,
+          "repeat": 6.0
+        },
+        {
+          "key": "te009#40",
+          "arm": "R2",
+          "original": 6.0,
+          "repeat": 5.0
+        },
+        {
+          "key": "te011#20",
+          "arm": "R2",
+          "original": 3.0,
+          "repeat": 3.0
+        },
+        {
+          "key": "te021#21",
+          "arm": "R2",
+          "original": 2.0,
+          "repeat": 4.0
+        },
+        {
+          "key": "te001#5",
+          "arm": "T",
+          "original": 8.5,
+          "repeat": 7.0
+        },
+        {
+          "key": "te009#40",
+          "arm": "T",
+          "original": 10.0,
+          "repeat": 9.5
+        },
+        {
+          "key": "te011#56",
+          "arm": "T",
+          "original": 9.5,
+          "repeat": 9.5
+        },
+        {
+          "key": "te053#15",
+          "arm": "T",
+          "original": 8.0,
+          "repeat": 8.0
+        }
+      ]
+    },
+    "same_gateway": {
+      "n": 12,
+      "original_served_models": [
+        "qoder-glm-5.3-flash"
+      ],
+      "identical_score": 7,
+      "alert_agreement": 12,
+      "mean_abs_diff": 0.417,
+      "max_abs_diff": 2.0,
+      "by_arm": {
+        "R1": {
+          "n": 4,
+          "identical_score": 3,
+          "alert_agreement": 4
+        },
+        "R2": {
+          "n": 4,
+          "identical_score": 1,
+          "alert_agreement": 4
+        },
+        "T": {
+          "n": 4,
+          "identical_score": 3,
+          "alert_agreement": 4
+        }
+      },
+      "items": [
+        {
+          "key": "te001#5",
+          "arm": "R1",
+          "original": 2.0,
+          "repeat": 2.0
+        },
+        {
+          "key": "te010#25",
+          "arm": "R1",
+          "original": 2.0,
+          "repeat": 3.0
+        },
+        {
+          "key": "te040#9",
+          "arm": "R1",
+          "original": 2.0,
+          "repeat": 2.0
+        },
+        {
+          "key": "te053#9",
+          "arm": "R1",
+          "original": 0.0,
+          "repeat": 0.0
+        },
+        {
+          "key": "te001#5",
+          "arm": "R2",
+          "original": 0.0,
+          "repeat": 0.0
+        },
+        {
+          "key": "te010#47",
+          "arm": "R2",
+          "original": 1.0,
+          "repeat": 0.0
+        },
+        {
+          "key": "te045#10",
+          "arm": "R2",
+          "original": 3.5,
+          "repeat": 3.0
+        },
+        {
+          "key": "te053#9",
+          "arm": "R2",
+          "original": 3.0,
+          "repeat": 5.0
+        },
+        {
+          "key": "te011#5",
+          "arm": "T",
+          "original": 8.5,
+          "repeat": 8.0
+        },
+        {
+          "key": "te046#6",
+          "arm": "T",
+          "original": 9.5,
+          "repeat": 9.5
+        },
+        {
+          "key": "te050#5",
+          "arm": "T",
+          "original": 9.0,
+          "repeat": 9.0
+        },
+        {
+          "key": "te053#9",
+          "arm": "T",
+          "original": 7.0,
+          "repeat": 7.0
+        }
+      ]
+    }
+  }
+}

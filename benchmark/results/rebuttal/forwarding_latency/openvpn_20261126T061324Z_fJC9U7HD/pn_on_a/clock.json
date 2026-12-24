@@ -1,0 +1,1284 @@
+[
+  {
+    "label": "before",
+    "best": {
+      "start_a_ns": 259624972603700,
+      "receive_b_ns": 759437909982438,
+      "respond_b_ns": 759437910016753,
+      "ack_a_ns": 259625010934000,
+      "midpoint_a_ns": 259624991768850,
+      "offset_b_minus_a_ns": 499812918230745.5,
+      "network_rtt_ns": 38295985
+    },
+    "probes": [
+      {
+        "start_a_ns": 259624972603700,
+        "receive_b_ns": 759437909982438,
+        "respond_b_ns": 759437910016753,
+        "ack_a_ns": 259625010934000,
+        "midpoint_a_ns": 259624991768850,
+        "offset_b_minus_a_ns": 499812918230745.5,
+        "network_rtt_ns": 38295985
+      },
+      {
+        "start_a_ns": 259625011084000,
+        "receive_b_ns": 759437958952802,
+        "respond_b_ns": 759437958996228,
+        "ack_a_ns": 259625060295500,
+        "midpoint_a_ns": 259625035689750,
+        "offset_b_minus_a_ns": 499812923284765.0,
+        "network_rtt_ns": 49168074
+      },
+      {
+        "start_a_ns": 259625060365000,
+        "receive_b_ns": 759437999561753,
+        "respond_b_ns": 759437999585512,
+        "ack_a_ns": 259625101643300,
+        "midpoint_a_ns": 259625081004150,
+        "offset_b_minus_a_ns": 499812918569482.5,
+        "network_rtt_ns": 41254541
+      },
+      {
+        "start_a_ns": 259625101743700,
+        "receive_b_ns": 759438049372935,
+        "respond_b_ns": 759438049397398,
+        "ack_a_ns": 259625153903400,
+        "midpoint_a_ns": 259625127823550,
+        "offset_b_minus_a_ns": 499812921561616.5,
+        "network_rtt_ns": 52135237
+      },
+      {
+        "start_a_ns": 259625153981900,
+        "receive_b_ns": 759438451458046,
+        "respond_b_ns": 759438451514675,
+        "ack_a_ns": 259625553204400,
+        "midpoint_a_ns": 259625353593150,
+        "offset_b_minus_a_ns": 499813097893210.5,
+        "network_rtt_ns": 399165871
+      },
+      {
+        "start_a_ns": 259625553283400,
+        "receive_b_ns": 759438501344153,
+        "respond_b_ns": 759438501385894,
+        "ack_a_ns": 259625610566900,
+        "midpoint_a_ns": 259625581925150,
+        "offset_b_minus_a_ns": 499812919439873.5,
+        "network_rtt_ns": 57241759
+      },
+      {
+        "start_a_ns": 259625610647400,
+        "receive_b_ns": 759438551454299,
+        "respond_b_ns": 759438551479243,
+        "ack_a_ns": 259625652981600,
+        "midpoint_a_ns": 259625631814500,
+        "offset_b_minus_a_ns": 499812919652271.0,
+        "network_rtt_ns": 42309256
+      },
+      {
+        "start_a_ns": 259625653042900,
+        "receive_b_ns": 759438598896084,
+        "respond_b_ns": 759438598920362,
+        "ack_a_ns": 259625703410500,
+        "midpoint_a_ns": 259625678226700,
+        "offset_b_minus_a_ns": 499812920681523.0,
+        "network_rtt_ns": 50343322
+      },
+      {
+        "start_a_ns": 259625703479200,
+        "receive_b_ns": 759438646642686,
+        "respond_b_ns": 759438646664612,
+        "ack_a_ns": 259625749032700,
+        "midpoint_a_ns": 259625726255950,
+        "offset_b_minus_a_ns": 499812920397699.0,
+        "network_rtt_ns": 45531574
+      },
+      {
+        "start_a_ns": 259625749090500,
+        "receive_b_ns": 759438696016755,
+        "respond_b_ns": 759438696038533,
+        "ack_a_ns": 259625797445500,
+        "midpoint_a_ns": 259625773268000,
+        "offset_b_minus_a_ns": 499812922759644.0,
+        "network_rtt_ns": 48333222
+      },
+      {
+        "start_a_ns": 259625797509400,
+        "receive_b_ns": 759438743747727,
+        "respond_b_ns": 759438743769671,
+        "ack_a_ns": 259625845131200,
+        "midpoint_a_ns": 259625821320300,
+        "offset_b_minus_a_ns": 499812922438399.0,
+        "network_rtt_ns": 47599856
+      },
+      {
+        "start_a_ns": 259625845176700,
+        "receive_b_ns": 759438792065071,
+        "respond_b_ns": 759438792087182,
+        "ack_a_ns": 259625895342400,
+        "midpoint_a_ns": 259625870259550,
+        "offset_b_minus_a_ns": 499812921816576.5,
+        "network_rtt_ns": 50143589
+      }
+    ]
+  },
+  {
+    "label": "after-100",
+    "best": {
+      "start_a_ns": 259655223588100,
+      "receive_b_ns": 759468170733601,
+      "respond_b_ns": 759468170765583,
+      "ack_a_ns": 259655271522100,
+      "midpoint_a_ns": 259655247555100,
+      "offset_b_minus_a_ns": 499812923194492.0,
+      "network_rtt_ns": 47902018
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259654955123700,
+        "receive_b_ns": 759467970251136,
+        "respond_b_ns": 759467970295062,
+        "ack_a_ns": 259655091468800,
+        "midpoint_a_ns": 259655023296250,
+        "offset_b_minus_a_ns": 499812946976849.0,
+        "network_rtt_ns": 136301174
+      },
+      {
+        "start_a_ns": 259655091666400,
+        "receive_b_ns": 759468038928111,
+        "respond_b_ns": 759468038964370,
+        "ack_a_ns": 259655157306600,
+        "midpoint_a_ns": 259655124486500,
+        "offset_b_minus_a_ns": 499812914459740.5,
+        "network_rtt_ns": 65603941
+      },
+      {
+        "start_a_ns": 259655157419200,
+        "receive_b_ns": 759468104684208,
+        "respond_b_ns": 759468104714245,
+        "ack_a_ns": 259655223496400,
+        "midpoint_a_ns": 259655190457800,
+        "offset_b_minus_a_ns": 499812914241426.5,
+        "network_rtt_ns": 66047163
+      },
+      {
+        "start_a_ns": 259655223588100,
+        "receive_b_ns": 759468170733601,
+        "respond_b_ns": 759468170765583,
+        "ack_a_ns": 259655271522100,
+        "midpoint_a_ns": 259655247555100,
+        "offset_b_minus_a_ns": 499812923194492.0,
+        "network_rtt_ns": 47902018
+      },
+      {
+        "start_a_ns": 259655271592400,
+        "receive_b_ns": 759468219634298,
+        "respond_b_ns": 759468219663483,
+        "ack_a_ns": 259655340518600,
+        "midpoint_a_ns": 259655306055500,
+        "offset_b_minus_a_ns": 499812913593390.5,
+        "network_rtt_ns": 68897015
+      },
+      {
+        "start_a_ns": 259655340593700,
+        "receive_b_ns": 759468288209791,
+        "respond_b_ns": 759468288240606,
+        "ack_a_ns": 259655389621300,
+        "midpoint_a_ns": 259655365107500,
+        "offset_b_minus_a_ns": 499812923117698.5,
+        "network_rtt_ns": 48996785
+      },
+      {
+        "start_a_ns": 259655389692800,
+        "receive_b_ns": 759468336838042,
+        "respond_b_ns": 759468336868283,
+        "ack_a_ns": 259655437659000,
+        "midpoint_a_ns": 259655413675900,
+        "offset_b_minus_a_ns": 499812923177262.5,
+        "network_rtt_ns": 47935959
+      },
+      {
+        "start_a_ns": 259655437757500,
+        "receive_b_ns": 759468386966742,
+        "respond_b_ns": 759468386995964,
+        "ack_a_ns": 259655574093400,
+        "midpoint_a_ns": 259655505925450,
+        "offset_b_minus_a_ns": 499812881055903.0,
+        "network_rtt_ns": 136306678
+      },
+      {
+        "start_a_ns": 259655574191900,
+        "receive_b_ns": 759468513202901,
+        "respond_b_ns": 759468513232327,
+        "ack_a_ns": 259655632445100,
+        "midpoint_a_ns": 259655603318500,
+        "offset_b_minus_a_ns": 499812909899114.0,
+        "network_rtt_ns": 58223774
+      },
+      {
+        "start_a_ns": 259655632539800,
+        "receive_b_ns": 759468580247946,
+        "respond_b_ns": 759468580283687,
+        "ack_a_ns": 259655969486200,
+        "midpoint_a_ns": 259655801013000,
+        "offset_b_minus_a_ns": 499812779252816.5,
+        "network_rtt_ns": 336910659
+      },
+      {
+        "start_a_ns": 259655969588000,
+        "receive_b_ns": 759468917834269,
+        "respond_b_ns": 759468917870639,
+        "ack_a_ns": 259656019614100,
+        "midpoint_a_ns": 259655994601050,
+        "offset_b_minus_a_ns": 499812923251404.0,
+        "network_rtt_ns": 49989730
+      }
+    ]
+  },
+  {
+    "label": "after-200",
+    "best": {
+      "start_a_ns": 259687108130400,
+      "receive_b_ns": 759500047192019,
+      "respond_b_ns": 759500047238353,
+      "ack_a_ns": 259687148180100,
+      "midpoint_a_ns": 259687128155250,
+      "offset_b_minus_a_ns": 499812919059936.0,
+      "network_rtt_ns": 40003366
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259686601205900,
+        "receive_b_ns": 759499627551748,
+        "respond_b_ns": 759499627681063,
+        "ack_a_ns": 259686729474300,
+        "midpoint_a_ns": 259686665340100,
+        "offset_b_minus_a_ns": 499812962276305.5,
+        "network_rtt_ns": 128139085
+      },
+      {
+        "start_a_ns": 259686729599300,
+        "receive_b_ns": 759499678115170,
+        "respond_b_ns": 759499678165559,
+        "ack_a_ns": 259686949924400,
+        "midpoint_a_ns": 259686839761850,
+        "offset_b_minus_a_ns": 499812838378514.5,
+        "network_rtt_ns": 220274711
+      },
+      {
+        "start_a_ns": 259686950001200,
+        "receive_b_ns": 759499899022356,
+        "respond_b_ns": 759499899058726,
+        "ack_a_ns": 259686999984600,
+        "midpoint_a_ns": 259686974992900,
+        "offset_b_minus_a_ns": 499812924047641.0,
+        "network_rtt_ns": 49947030
+      },
+      {
+        "start_a_ns": 259687000028400,
+        "receive_b_ns": 759499948440293,
+        "respond_b_ns": 759499948469960,
+        "ack_a_ns": 259687048425400,
+        "midpoint_a_ns": 259687024226900,
+        "offset_b_minus_a_ns": 499812924228226.5,
+        "network_rtt_ns": 48367333
+      },
+      {
+        "start_a_ns": 259687048461800,
+        "receive_b_ns": 759499997595600,
+        "respond_b_ns": 759499997626526,
+        "ack_a_ns": 259687108048400,
+        "midpoint_a_ns": 259687078255100,
+        "offset_b_minus_a_ns": 499812919355963.0,
+        "network_rtt_ns": 59555674
+      },
+      {
+        "start_a_ns": 259687108130400,
+        "receive_b_ns": 759500047192019,
+        "respond_b_ns": 759500047238353,
+        "ack_a_ns": 259687148180100,
+        "midpoint_a_ns": 259687128155250,
+        "offset_b_minus_a_ns": 499812919059936.0,
+        "network_rtt_ns": 40003366
+      },
+      {
+        "start_a_ns": 259687148282200,
+        "receive_b_ns": 759500087349689,
+        "respond_b_ns": 759500087379226,
+        "ack_a_ns": 259687244853500,
+        "midpoint_a_ns": 259687196567850,
+        "offset_b_minus_a_ns": 499812890796607.5,
+        "network_rtt_ns": 96541763
+      },
+      {
+        "start_a_ns": 259687244919000,
+        "receive_b_ns": 759500194501569,
+        "respond_b_ns": 759500194550995,
+        "ack_a_ns": 259687295152000,
+        "midpoint_a_ns": 259687270035500,
+        "offset_b_minus_a_ns": 499812924490782.0,
+        "network_rtt_ns": 50183574
+      },
+      {
+        "start_a_ns": 259687295213000,
+        "receive_b_ns": 759500234603443,
+        "respond_b_ns": 759500234637721,
+        "ack_a_ns": 259687335409500,
+        "midpoint_a_ns": 259687315311250,
+        "offset_b_minus_a_ns": 499812919309332.0,
+        "network_rtt_ns": 40162222
+      },
+      {
+        "start_a_ns": 259687335476500,
+        "receive_b_ns": 759500284177732,
+        "respond_b_ns": 759500284210251,
+        "ack_a_ns": 259687385485400,
+        "midpoint_a_ns": 259687360480950,
+        "offset_b_minus_a_ns": 499812923713041.5,
+        "network_rtt_ns": 49976381
+      },
+      {
+        "start_a_ns": 259687385608900,
+        "receive_b_ns": 759500329335602,
+        "respond_b_ns": 759500329358102,
+        "ack_a_ns": 259687430809400,
+        "midpoint_a_ns": 259687408209150,
+        "offset_b_minus_a_ns": 499812921137702.0,
+        "network_rtt_ns": 45178000
+      }
+    ]
+  },
+  {
+    "label": "after-300",
+    "best": {
+      "start_a_ns": 259722014596700,
+      "receive_b_ns": 759534963070980,
+      "respond_b_ns": 759534963091425,
+      "ack_a_ns": 259722063121700,
+      "midpoint_a_ns": 259722038859200,
+      "offset_b_minus_a_ns": 499812924222002.5,
+      "network_rtt_ns": 48504555
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259721725437500,
+        "receive_b_ns": 759534753697148,
+        "respond_b_ns": 759534753727648,
+        "ack_a_ns": 259721853586200,
+        "midpoint_a_ns": 259721789511850,
+        "offset_b_minus_a_ns": 499812964200548.0,
+        "network_rtt_ns": 128118200
+      },
+      {
+        "start_a_ns": 259721853670000,
+        "receive_b_ns": 759534802979639,
+        "respond_b_ns": 759534803005491,
+        "ack_a_ns": 259721902939900,
+        "midpoint_a_ns": 259721878304950,
+        "offset_b_minus_a_ns": 499812924687615.0,
+        "network_rtt_ns": 49244048
+      },
+      {
+        "start_a_ns": 259721903008500,
+        "receive_b_ns": 759534852520686,
+        "respond_b_ns": 759534852541094,
+        "ack_a_ns": 259721963777900,
+        "midpoint_a_ns": 259721933393200,
+        "offset_b_minus_a_ns": 499812919137690.0,
+        "network_rtt_ns": 60748992
+      },
+      {
+        "start_a_ns": 259721963860800,
+        "receive_b_ns": 759534912309855,
+        "respond_b_ns": 759534912336244,
+        "ack_a_ns": 259722014517100,
+        "midpoint_a_ns": 259721989188950,
+        "offset_b_minus_a_ns": 499812923134099.5,
+        "network_rtt_ns": 50629911
+      },
+      {
+        "start_a_ns": 259722014596700,
+        "receive_b_ns": 759534963070980,
+        "respond_b_ns": 759534963091425,
+        "ack_a_ns": 259722063121700,
+        "midpoint_a_ns": 259722038859200,
+        "offset_b_minus_a_ns": 499812924222002.5,
+        "network_rtt_ns": 48504555
+      },
+      {
+        "start_a_ns": 259722063231100,
+        "receive_b_ns": 759535298943634,
+        "respond_b_ns": 759535298970337,
+        "ack_a_ns": 259722400915000,
+        "midpoint_a_ns": 259722232073050,
+        "offset_b_minus_a_ns": 499813066883935.5,
+        "network_rtt_ns": 337657197
+      },
+      {
+        "start_a_ns": 259722401009000,
+        "receive_b_ns": 759535350658780,
+        "respond_b_ns": 759535350741650,
+        "ack_a_ns": 259722450570900,
+        "midpoint_a_ns": 259722425789950,
+        "offset_b_minus_a_ns": 499812924910265.0,
+        "network_rtt_ns": 49479030
+      },
+      {
+        "start_a_ns": 259722450630700,
+        "receive_b_ns": 759535400032827,
+        "respond_b_ns": 759535400067827,
+        "ack_a_ns": 259722499873200,
+        "midpoint_a_ns": 259722475251950,
+        "offset_b_minus_a_ns": 499812924798377.0,
+        "network_rtt_ns": 49207500
+      },
+      {
+        "start_a_ns": 259722499925900,
+        "receive_b_ns": 759535439790661,
+        "respond_b_ns": 759535439811032,
+        "ack_a_ns": 259722571418600,
+        "midpoint_a_ns": 259722535672250,
+        "offset_b_minus_a_ns": 499812904128596.5,
+        "network_rtt_ns": 71472329
+      },
+      {
+        "start_a_ns": 259722571489600,
+        "receive_b_ns": 759535793250142,
+        "respond_b_ns": 759535793276512,
+        "ack_a_ns": 259722893937400,
+        "midpoint_a_ns": 259722732713500,
+        "offset_b_minus_a_ns": 499813060549827.0,
+        "network_rtt_ns": 322421430
+      },
+      {
+        "start_a_ns": 259722894037500,
+        "receive_b_ns": 759535842765319,
+        "respond_b_ns": 759535842787004,
+        "ack_a_ns": 259722980860000,
+        "midpoint_a_ns": 259722937448750,
+        "offset_b_minus_a_ns": 499812905327411.5,
+        "network_rtt_ns": 86800815
+      }
+    ]
+  },
+  {
+    "label": "after-400",
+    "best": {
+      "start_a_ns": 259756759643800,
+      "receive_b_ns": 759569698541792,
+      "respond_b_ns": 759569698565144,
+      "ack_a_ns": 259756798686400,
+      "midpoint_a_ns": 259756779165100,
+      "offset_b_minus_a_ns": 499812919388368.0,
+      "network_rtt_ns": 39019248
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259756554271800,
+        "receive_b_ns": 759569590534637,
+        "respond_b_ns": 759569590561896,
+        "ack_a_ns": 259756710104700,
+        "midpoint_a_ns": 259756632188250,
+        "offset_b_minus_a_ns": 499812958360016.5,
+        "network_rtt_ns": 155805641
+      },
+      {
+        "start_a_ns": 259756710182200,
+        "receive_b_ns": 759569659393867,
+        "respond_b_ns": 759569659423034,
+        "ack_a_ns": 259756759565900,
+        "midpoint_a_ns": 259756734874050,
+        "offset_b_minus_a_ns": 499812924534400.5,
+        "network_rtt_ns": 49354533
+      },
+      {
+        "start_a_ns": 259756759643800,
+        "receive_b_ns": 759569698541792,
+        "respond_b_ns": 759569698565144,
+        "ack_a_ns": 259756798686400,
+        "midpoint_a_ns": 259756779165100,
+        "offset_b_minus_a_ns": 499812919388368.0,
+        "network_rtt_ns": 39019248
+      },
+      {
+        "start_a_ns": 259756798764500,
+        "receive_b_ns": 759569747985634,
+        "respond_b_ns": 759569748024912,
+        "ack_a_ns": 259757235773300,
+        "midpoint_a_ns": 259757017268900,
+        "offset_b_minus_a_ns": 499812730736373.0,
+        "network_rtt_ns": 436969522
+      },
+      {
+        "start_a_ns": 259757235860700,
+        "receive_b_ns": 759570176654836,
+        "respond_b_ns": 759570176684243,
+        "ack_a_ns": 259757279954000,
+        "midpoint_a_ns": 259757257907350,
+        "offset_b_minus_a_ns": 499812918762189.5,
+        "network_rtt_ns": 44063893
+      },
+      {
+        "start_a_ns": 259757279994500,
+        "receive_b_ns": 759570232104713,
+        "respond_b_ns": 759570232137362,
+        "ack_a_ns": 259757331725800,
+        "midpoint_a_ns": 259757305860150,
+        "offset_b_minus_a_ns": 499812926260887.5,
+        "network_rtt_ns": 51698651
+      },
+      {
+        "start_a_ns": 259757331803800,
+        "receive_b_ns": 759570280648905,
+        "respond_b_ns": 759570280676257,
+        "ack_a_ns": 259757384761200,
+        "midpoint_a_ns": 259757358282500,
+        "offset_b_minus_a_ns": 499812922380081.0,
+        "network_rtt_ns": 52930048
+      },
+      {
+        "start_a_ns": 259757384854100,
+        "receive_b_ns": 759570332799792,
+        "respond_b_ns": 759570332826366,
+        "ack_a_ns": 259757432285800,
+        "midpoint_a_ns": 259757408569950,
+        "offset_b_minus_a_ns": 499812924243129.0,
+        "network_rtt_ns": 47405126
+      },
+      {
+        "start_a_ns": 259757432388300,
+        "receive_b_ns": 759570380924890,
+        "respond_b_ns": 759570380955834,
+        "ack_a_ns": 259757480790900,
+        "midpoint_a_ns": 259757456589600,
+        "offset_b_minus_a_ns": 499812924350762.0,
+        "network_rtt_ns": 48371656
+      },
+      {
+        "start_a_ns": 259757480851200,
+        "receive_b_ns": 759570429049488,
+        "respond_b_ns": 759570429078655,
+        "ack_a_ns": 259757529522900,
+        "midpoint_a_ns": 259757505187050,
+        "offset_b_minus_a_ns": 499812923877021.5,
+        "network_rtt_ns": 48642533
+      },
+      {
+        "start_a_ns": 259757529627200,
+        "receive_b_ns": 759570477849958,
+        "respond_b_ns": 759570477875051,
+        "ack_a_ns": 259757577431100,
+        "midpoint_a_ns": 259757553529150,
+        "offset_b_minus_a_ns": 499812924333354.5,
+        "network_rtt_ns": 47778807
+      }
+    ]
+  },
+  {
+    "label": "after-500",
+    "best": {
+      "start_a_ns": 259782959878900,
+      "receive_b_ns": 759595900506575,
+      "respond_b_ns": 759595900525723,
+      "ack_a_ns": 259783000754200,
+      "midpoint_a_ns": 259782980316550,
+      "offset_b_minus_a_ns": 499812920199599.0,
+      "network_rtt_ns": 40856152
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259782772497100,
+        "receive_b_ns": 759595760061461,
+        "respond_b_ns": 759595760089961,
+        "ack_a_ns": 259782859279400,
+        "midpoint_a_ns": 259782815888250,
+        "offset_b_minus_a_ns": 499812944187461.0,
+        "network_rtt_ns": 86753800
+      },
+      {
+        "start_a_ns": 259782859338100,
+        "receive_b_ns": 759595808227373,
+        "respond_b_ns": 759595808254262,
+        "ack_a_ns": 259782909668300,
+        "midpoint_a_ns": 259782884503200,
+        "offset_b_minus_a_ns": 499812923737617.5,
+        "network_rtt_ns": 50303311
+      },
+      {
+        "start_a_ns": 259782909793700,
+        "receive_b_ns": 759595859307034,
+        "respond_b_ns": 759595859326701,
+        "ack_a_ns": 259782959783100,
+        "midpoint_a_ns": 259782934788400,
+        "offset_b_minus_a_ns": 499812924528467.5,
+        "network_rtt_ns": 49969733
+      },
+      {
+        "start_a_ns": 259782959878900,
+        "receive_b_ns": 759595900506575,
+        "respond_b_ns": 759595900525723,
+        "ack_a_ns": 259783000754200,
+        "midpoint_a_ns": 259782980316550,
+        "offset_b_minus_a_ns": 499812920199599.0,
+        "network_rtt_ns": 40856152
+      },
+      {
+        "start_a_ns": 259783000865300,
+        "receive_b_ns": 759595951098697,
+        "respond_b_ns": 759595951118346,
+        "ack_a_ns": 259783051691100,
+        "midpoint_a_ns": 259783026278200,
+        "offset_b_minus_a_ns": 499812924830321.5,
+        "network_rtt_ns": 50806151
+      },
+      {
+        "start_a_ns": 259783051734600,
+        "receive_b_ns": 759596001872172,
+        "respond_b_ns": 759596001895395,
+        "ack_a_ns": 259783102082000,
+        "midpoint_a_ns": 259783076908300,
+        "offset_b_minus_a_ns": 499812924975483.5,
+        "network_rtt_ns": 50324177
+      },
+      {
+        "start_a_ns": 259783102154600,
+        "receive_b_ns": 759596052172627,
+        "respond_b_ns": 759596052194942,
+        "ack_a_ns": 259783158722300,
+        "midpoint_a_ns": 259783130438450,
+        "offset_b_minus_a_ns": 499812921745334.5,
+        "network_rtt_ns": 56545385
+      },
+      {
+        "start_a_ns": 259783158763100,
+        "receive_b_ns": 759596108620488,
+        "respond_b_ns": 759596108677785,
+        "ack_a_ns": 259783214529000,
+        "midpoint_a_ns": 259783186646050,
+        "offset_b_minus_a_ns": 499812922003086.5,
+        "network_rtt_ns": 55708603
+      },
+      {
+        "start_a_ns": 259783214585900,
+        "receive_b_ns": 759596164682163,
+        "respond_b_ns": 759596164719830,
+        "ack_a_ns": 259783264951800,
+        "midpoint_a_ns": 259783239768850,
+        "offset_b_minus_a_ns": 499812924932146.5,
+        "network_rtt_ns": 50328233
+      },
+      {
+        "start_a_ns": 259783265065300,
+        "receive_b_ns": 759596214946248,
+        "respond_b_ns": 759596214974859,
+        "ack_a_ns": 259783314064200,
+        "midpoint_a_ns": 259783289564750,
+        "offset_b_minus_a_ns": 499812925395803.5,
+        "network_rtt_ns": 48970289
+      },
+      {
+        "start_a_ns": 259783314128800,
+        "receive_b_ns": 759596268438693,
+        "respond_b_ns": 759596268492212,
+        "ack_a_ns": 259783371361200,
+        "midpoint_a_ns": 259783342745000,
+        "offset_b_minus_a_ns": 499812925720452.5,
+        "network_rtt_ns": 57178881
+      }
+    ]
+  },
+  {
+    "label": "after-600",
+    "best": {
+      "start_a_ns": 259810868511900,
+      "receive_b_ns": 759623809272164,
+      "respond_b_ns": 759623809293201,
+      "ack_a_ns": 259810908928300,
+      "midpoint_a_ns": 259810888720100,
+      "offset_b_minus_a_ns": 499812920562582.5,
+      "network_rtt_ns": 40395363
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259810560095200,
+        "receive_b_ns": 759623614964755,
+        "respond_b_ns": 759623615007755,
+        "ack_a_ns": 259810714075100,
+        "midpoint_a_ns": 259810637085150,
+        "offset_b_minus_a_ns": 499812977901105.0,
+        "network_rtt_ns": 153936900
+      },
+      {
+        "start_a_ns": 259810714207800,
+        "receive_b_ns": 759623663774186,
+        "respond_b_ns": 759623663805594,
+        "ack_a_ns": 259810767950000,
+        "midpoint_a_ns": 259810741078900,
+        "offset_b_minus_a_ns": 499812922710990.0,
+        "network_rtt_ns": 53710792
+      },
+      {
+        "start_a_ns": 259810768019300,
+        "receive_b_ns": 759623718666061,
+        "respond_b_ns": 759623718700228,
+        "ack_a_ns": 259810819069700,
+        "midpoint_a_ns": 259810793544500,
+        "offset_b_minus_a_ns": 499812925138644.5,
+        "network_rtt_ns": 51016233
+      },
+      {
+        "start_a_ns": 259810819154300,
+        "receive_b_ns": 759623769190441,
+        "respond_b_ns": 759623769222738,
+        "ack_a_ns": 259810868428900,
+        "midpoint_a_ns": 259810843791600,
+        "offset_b_minus_a_ns": 499812925414989.5,
+        "network_rtt_ns": 49242303
+      },
+      {
+        "start_a_ns": 259810868511900,
+        "receive_b_ns": 759623809272164,
+        "respond_b_ns": 759623809293201,
+        "ack_a_ns": 259810908928300,
+        "midpoint_a_ns": 259810888720100,
+        "offset_b_minus_a_ns": 499812920562582.5,
+        "network_rtt_ns": 40395363
+      },
+      {
+        "start_a_ns": 259810909015300,
+        "receive_b_ns": 759623858705634,
+        "respond_b_ns": 759623858733727,
+        "ack_a_ns": 259810958710100,
+        "midpoint_a_ns": 259810933862700,
+        "offset_b_minus_a_ns": 499812924856980.5,
+        "network_rtt_ns": 49666707
+      },
+      {
+        "start_a_ns": 259810958854500,
+        "receive_b_ns": 759623908820273,
+        "respond_b_ns": 759623908851976,
+        "ack_a_ns": 259811010033600,
+        "midpoint_a_ns": 259810984444050,
+        "offset_b_minus_a_ns": 499812924392074.5,
+        "network_rtt_ns": 51147397
+      },
+      {
+        "start_a_ns": 259811010110100,
+        "receive_b_ns": 759623950266832,
+        "respond_b_ns": 759623950292036,
+        "ack_a_ns": 259811053205800,
+        "midpoint_a_ns": 259811031657950,
+        "offset_b_minus_a_ns": 499812918621484.0,
+        "network_rtt_ns": 43070496
+      },
+      {
+        "start_a_ns": 259811053342700,
+        "receive_b_ns": 759624003141478,
+        "respond_b_ns": 759624003178775,
+        "ack_a_ns": 259811105460000,
+        "midpoint_a_ns": 259811079401350,
+        "offset_b_minus_a_ns": 499812923758776.5,
+        "network_rtt_ns": 52080003
+      },
+      {
+        "start_a_ns": 259811105525700,
+        "receive_b_ns": 759624055338530,
+        "respond_b_ns": 759624055412920,
+        "ack_a_ns": 259811156998900,
+        "midpoint_a_ns": 259811131262300,
+        "offset_b_minus_a_ns": 499812924113425.0,
+        "network_rtt_ns": 51398810
+      },
+      {
+        "start_a_ns": 259811157100400,
+        "receive_b_ns": 759624097236461,
+        "respond_b_ns": 759624097269036,
+        "ack_a_ns": 259811199018600,
+        "midpoint_a_ns": 259811178059500,
+        "offset_b_minus_a_ns": 499812919193248.5,
+        "network_rtt_ns": 41885625
+      }
+    ]
+  },
+  {
+    "label": "after-700",
+    "best": {
+      "start_a_ns": 259838572975800,
+      "receive_b_ns": 759651515770796,
+      "respond_b_ns": 759651515798241,
+      "ack_a_ns": 259838614396100,
+      "midpoint_a_ns": 259838593685950,
+      "offset_b_minus_a_ns": 499812922098568.5,
+      "network_rtt_ns": 41392855
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259838074381700,
+        "receive_b_ns": 759651114157282,
+        "respond_b_ns": 759651114184393,
+        "ack_a_ns": 259838213672900,
+        "midpoint_a_ns": 259838144027300,
+        "offset_b_minus_a_ns": 499812970143537.5,
+        "network_rtt_ns": 139264089
+      },
+      {
+        "start_a_ns": 259838213753900,
+        "receive_b_ns": 759651163651882,
+        "respond_b_ns": 759651163677900,
+        "ack_a_ns": 259838266126500,
+        "midpoint_a_ns": 259838239940200,
+        "offset_b_minus_a_ns": 499812923724691.0,
+        "network_rtt_ns": 52346582
+      },
+      {
+        "start_a_ns": 259838266194700,
+        "receive_b_ns": 759651216512620,
+        "respond_b_ns": 759651216537212,
+        "ack_a_ns": 259838316361400,
+        "midpoint_a_ns": 259838291278050,
+        "offset_b_minus_a_ns": 499812925246866.0,
+        "network_rtt_ns": 50142108
+      },
+      {
+        "start_a_ns": 259838316437500,
+        "receive_b_ns": 759651267125315,
+        "respond_b_ns": 759651267149426,
+        "ack_a_ns": 259838366739300,
+        "midpoint_a_ns": 259838341588400,
+        "offset_b_minus_a_ns": 499812925548970.5,
+        "network_rtt_ns": 50277689
+      },
+      {
+        "start_a_ns": 259838366814000,
+        "receive_b_ns": 759651321309779,
+        "respond_b_ns": 759651321339649,
+        "ack_a_ns": 259838419673800,
+        "midpoint_a_ns": 259838393243900,
+        "offset_b_minus_a_ns": 499812928080814.0,
+        "network_rtt_ns": 52829930
+      },
+      {
+        "start_a_ns": 259838419775400,
+        "receive_b_ns": 759651371649269,
+        "respond_b_ns": 759651371674584,
+        "ack_a_ns": 259838470760200,
+        "midpoint_a_ns": 259838445267800,
+        "offset_b_minus_a_ns": 499812926394126.5,
+        "network_rtt_ns": 50959485
+      },
+      {
+        "start_a_ns": 259838470838500,
+        "receive_b_ns": 759651424342489,
+        "respond_b_ns": 759651424391785,
+        "ack_a_ns": 259838522853800,
+        "midpoint_a_ns": 259838496846150,
+        "offset_b_minus_a_ns": 499812927520987.0,
+        "network_rtt_ns": 51966004
+      },
+      {
+        "start_a_ns": 259838522926100,
+        "receive_b_ns": 759651474265941,
+        "respond_b_ns": 759651474299219,
+        "ack_a_ns": 259838572882100,
+        "midpoint_a_ns": 259838547904100,
+        "offset_b_minus_a_ns": 499812926378480.0,
+        "network_rtt_ns": 49922722
+      },
+      {
+        "start_a_ns": 259838572975800,
+        "receive_b_ns": 759651515770796,
+        "respond_b_ns": 759651515798241,
+        "ack_a_ns": 259838614396100,
+        "midpoint_a_ns": 259838593685950,
+        "offset_b_minus_a_ns": 499812922098568.5,
+        "network_rtt_ns": 41392855
+      },
+      {
+        "start_a_ns": 259838614488900,
+        "receive_b_ns": 759651575882980,
+        "respond_b_ns": 759651575912332,
+        "ack_a_ns": 259838676363200,
+        "midpoint_a_ns": 259838645426050,
+        "offset_b_minus_a_ns": 499812930471606.0,
+        "network_rtt_ns": 61844948
+      },
+      {
+        "start_a_ns": 259838676432400,
+        "receive_b_ns": 759651627631956,
+        "respond_b_ns": 759651627656938,
+        "ack_a_ns": 259838726028600,
+        "midpoint_a_ns": 259838701230500,
+        "offset_b_minus_a_ns": 499812926413947.0,
+        "network_rtt_ns": 49571218
+      }
+    ]
+  },
+  {
+    "label": "after-800",
+    "best": {
+      "start_a_ns": 259864220849100,
+      "receive_b_ns": 759677162320321,
+      "respond_b_ns": 759677162349543,
+      "ack_a_ns": 259864261059100,
+      "midpoint_a_ns": 259864240954100,
+      "offset_b_minus_a_ns": 499812921380832.0,
+      "network_rtt_ns": 40180778
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259863681526800,
+        "receive_b_ns": 759676673037276,
+        "respond_b_ns": 759676673062684,
+        "ack_a_ns": 259863774226400,
+        "midpoint_a_ns": 259863727876600,
+        "offset_b_minus_a_ns": 499812945173380.0,
+        "network_rtt_ns": 92674192
+      },
+      {
+        "start_a_ns": 259863774288300,
+        "receive_b_ns": 759676724808604,
+        "respond_b_ns": 759676724838678,
+        "ack_a_ns": 259863824074300,
+        "midpoint_a_ns": 259863799181300,
+        "offset_b_minus_a_ns": 499812925642341.0,
+        "network_rtt_ns": 49755926
+      },
+      {
+        "start_a_ns": 259863824153300,
+        "receive_b_ns": 759676775648613,
+        "respond_b_ns": 759676775678465,
+        "ack_a_ns": 259863876071300,
+        "midpoint_a_ns": 259863850112300,
+        "offset_b_minus_a_ns": 499812925551239.0,
+        "network_rtt_ns": 51888148
+      },
+      {
+        "start_a_ns": 259863876153200,
+        "receive_b_ns": 759676826295826,
+        "respond_b_ns": 759676826323048,
+        "ack_a_ns": 259863924792500,
+        "midpoint_a_ns": 259863900472850,
+        "offset_b_minus_a_ns": 499812925836587.0,
+        "network_rtt_ns": 48612078
+      },
+      {
+        "start_a_ns": 259863924831300,
+        "receive_b_ns": 759676875412553,
+        "respond_b_ns": 759676875440183,
+        "ack_a_ns": 259863974848200,
+        "midpoint_a_ns": 259863949839750,
+        "offset_b_minus_a_ns": 499812925586618.0,
+        "network_rtt_ns": 49989270
+      },
+      {
+        "start_a_ns": 259863974926400,
+        "receive_b_ns": 759676926627008,
+        "respond_b_ns": 759676926654397,
+        "ack_a_ns": 259864025189300,
+        "midpoint_a_ns": 259864000057850,
+        "offset_b_minus_a_ns": 499812926582852.5,
+        "network_rtt_ns": 50235511
+      },
+      {
+        "start_a_ns": 259864025246900,
+        "receive_b_ns": 759676976435571,
+        "respond_b_ns": 759676976467701,
+        "ack_a_ns": 259864078677200,
+        "midpoint_a_ns": 259864051962050,
+        "offset_b_minus_a_ns": 499812924489586.0,
+        "network_rtt_ns": 53398170
+      },
+      {
+        "start_a_ns": 259864078733100,
+        "receive_b_ns": 759677025268723,
+        "respond_b_ns": 759677025290242,
+        "ack_a_ns": 259864124661000,
+        "midpoint_a_ns": 259864101697050,
+        "offset_b_minus_a_ns": 499812923582432.5,
+        "network_rtt_ns": 45906381
+      },
+      {
+        "start_a_ns": 259864124749300,
+        "receive_b_ns": 759677069192936,
+        "respond_b_ns": 759677069228140,
+        "ack_a_ns": 259864170377300,
+        "midpoint_a_ns": 259864147563300,
+        "offset_b_minus_a_ns": 499812921647238.0,
+        "network_rtt_ns": 45592796
+      },
+      {
+        "start_a_ns": 259864170434100,
+        "receive_b_ns": 759677119344407,
+        "respond_b_ns": 759677119381500,
+        "ack_a_ns": 259864220774000,
+        "midpoint_a_ns": 259864195604050,
+        "offset_b_minus_a_ns": 499812923758903.5,
+        "network_rtt_ns": 50302807
+      },
+      {
+        "start_a_ns": 259864220849100,
+        "receive_b_ns": 759677162320321,
+        "respond_b_ns": 759677162349543,
+        "ack_a_ns": 259864261059100,
+        "midpoint_a_ns": 259864240954100,
+        "offset_b_minus_a_ns": 499812921380832.0,
+        "network_rtt_ns": 40180778
+      }
+    ]
+  },
+  {
+    "label": "after-900",
+    "best": {
+      "start_a_ns": 259894229998300,
+      "receive_b_ns": 759707170157262,
+      "respond_b_ns": 759707170188317,
+      "ack_a_ns": 259894268852600,
+      "midpoint_a_ns": 259894249425450,
+      "offset_b_minus_a_ns": 499812920747339.5,
+      "network_rtt_ns": 38823245
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259893957229900,
+        "receive_b_ns": 759706970577088,
+        "respond_b_ns": 759706970606570,
+        "ack_a_ns": 259894074815400,
+        "midpoint_a_ns": 259894016022650,
+        "offset_b_minus_a_ns": 499812954569179.0,
+        "network_rtt_ns": 117556018
+      },
+      {
+        "start_a_ns": 259894074895300,
+        "receive_b_ns": 759707026377796,
+        "respond_b_ns": 759707026400592,
+        "ack_a_ns": 259894124545400,
+        "midpoint_a_ns": 259894099720350,
+        "offset_b_minus_a_ns": 499812926668844.0,
+        "network_rtt_ns": 49627304
+      },
+      {
+        "start_a_ns": 259894124620500,
+        "receive_b_ns": 759707074753761,
+        "respond_b_ns": 759707074774965,
+        "ack_a_ns": 259894173771700,
+        "midpoint_a_ns": 259894149196100,
+        "offset_b_minus_a_ns": 499812925568263.0,
+        "network_rtt_ns": 49129996
+      },
+      {
+        "start_a_ns": 259894173856600,
+        "receive_b_ns": 759707123550968,
+        "respond_b_ns": 759707123598876,
+        "ack_a_ns": 259894229928200,
+        "midpoint_a_ns": 259894201892400,
+        "offset_b_minus_a_ns": 499812921682522.0,
+        "network_rtt_ns": 56023692
+      },
+      {
+        "start_a_ns": 259894229998300,
+        "receive_b_ns": 759707170157262,
+        "respond_b_ns": 759707170188317,
+        "ack_a_ns": 259894268852600,
+        "midpoint_a_ns": 259894249425450,
+        "offset_b_minus_a_ns": 499812920747339.5,
+        "network_rtt_ns": 38823245
+      },
+      {
+        "start_a_ns": 259894268939700,
+        "receive_b_ns": 759707218968432,
+        "respond_b_ns": 759707218994413,
+        "ack_a_ns": 259894318921400,
+        "midpoint_a_ns": 259894293930550,
+        "offset_b_minus_a_ns": 499812925050872.5,
+        "network_rtt_ns": 49955719
+      },
+      {
+        "start_a_ns": 259894318985100,
+        "receive_b_ns": 759707270348609,
+        "respond_b_ns": 759707270369868,
+        "ack_a_ns": 259894368532100,
+        "midpoint_a_ns": 259894343758600,
+        "offset_b_minus_a_ns": 499812926600638.5,
+        "network_rtt_ns": 49525741
+      },
+      {
+        "start_a_ns": 259894368588700,
+        "receive_b_ns": 759707318424610,
+        "respond_b_ns": 759707318444425,
+        "ack_a_ns": 259894421590800,
+        "midpoint_a_ns": 259894395089750,
+        "offset_b_minus_a_ns": 499812923344767.5,
+        "network_rtt_ns": 52982285
+      },
+      {
+        "start_a_ns": 259894421668600,
+        "receive_b_ns": 759707371696237,
+        "respond_b_ns": 759707371716719,
+        "ack_a_ns": 259894470946100,
+        "midpoint_a_ns": 259894446307350,
+        "offset_b_minus_a_ns": 499812925399128.0,
+        "network_rtt_ns": 49257018
+      },
+      {
+        "start_a_ns": 259894471034000,
+        "receive_b_ns": 759707421353632,
+        "respond_b_ns": 759707421376354,
+        "ack_a_ns": 259894519576800,
+        "midpoint_a_ns": 259894495305400,
+        "offset_b_minus_a_ns": 499812926059593.0,
+        "network_rtt_ns": 48520078
+      },
+      {
+        "start_a_ns": 259894519626000,
+        "receive_b_ns": 759707470407525,
+        "respond_b_ns": 759707470426006,
+        "ack_a_ns": 259894573930100,
+        "midpoint_a_ns": 259894546778050,
+        "offset_b_minus_a_ns": 499812923638715.5,
+        "network_rtt_ns": 54285619
+      }
+    ]
+  },
+  {
+    "label": "after-1000",
+    "best": {
+      "start_a_ns": 259925491501700,
+      "receive_b_ns": 759738432718953,
+      "respond_b_ns": 759738432747268,
+      "ack_a_ns": 259925530269200,
+      "midpoint_a_ns": 259925510885450,
+      "offset_b_minus_a_ns": 499812921847660.5,
+      "network_rtt_ns": 38739185
+    },
+    "probes": [
+      {
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "start_a_ns": 259925200563100,
+        "receive_b_ns": 759738193237137,
+        "respond_b_ns": 759738193266322,
+        "ack_a_ns": 259925291857400,
+        "midpoint_a_ns": 259925246210250,
+        "offset_b_minus_a_ns": 499812947041479.5,
+        "network_rtt_ns": 91265115
+      },
+      {
+        "start_a_ns": 259925291937700,
+        "receive_b_ns": 759738243388495,
+        "respond_b_ns": 759738243438625,
+        "ack_a_ns": 259925340680600,
+        "midpoint_a_ns": 259925316309150,
+        "offset_b_minus_a_ns": 499812927104410.0,
+        "network_rtt_ns": 48692770
+      },
+      {
+        "start_a_ns": 259925340724000,
+        "receive_b_ns": 759738291954034,
+        "respond_b_ns": 759738291987979,
+        "ack_a_ns": 259925389977500,
+        "midpoint_a_ns": 259925365350750,
+        "offset_b_minus_a_ns": 499812926620256.5,
+        "network_rtt_ns": 49219555
+      },
+      {
+        "start_a_ns": 259925390048200,
+        "receive_b_ns": 759738341920522,
+        "respond_b_ns": 759738341952763,
+        "ack_a_ns": 259925439734000,
+        "midpoint_a_ns": 259925414891100,
+        "offset_b_minus_a_ns": 499812927045542.5,
+        "network_rtt_ns": 49653559
+      },
+      {
+        "start_a_ns": 259925439775800,
+        "receive_b_ns": 759738392471214,
+        "respond_b_ns": 759738392499603,
+        "ack_a_ns": 259925491436100,
+        "midpoint_a_ns": 259925465605950,
+        "offset_b_minus_a_ns": 499812926879458.5,
+        "network_rtt_ns": 51631911
+      },
+      {
+        "start_a_ns": 259925491501700,
+        "receive_b_ns": 759738432718953,
+        "respond_b_ns": 759738432747268,
+        "ack_a_ns": 259925530269200,
+        "midpoint_a_ns": 259925510885450,
+        "offset_b_minus_a_ns": 499812921847660.5,
+        "network_rtt_ns": 38739185
+      },
+      {
+        "start_a_ns": 259925530310200,
+        "receive_b_ns": 759738481966549,
+        "respond_b_ns": 759738481996235,
+        "ack_a_ns": 259925616139000,
+        "midpoint_a_ns": 259925573224600,
+        "offset_b_minus_a_ns": 499812908756792.0,
+        "network_rtt_ns": 85799114
+      },
+      {
+        "start_a_ns": 259925616182600,
+        "receive_b_ns": 759738568202691,
+        "respond_b_ns": 759738568231320,
+        "ack_a_ns": 259925665883100,
+        "midpoint_a_ns": 259925641032850,
+        "offset_b_minus_a_ns": 499812927184155.5,
+        "network_rtt_ns": 49671871
+      },
+      {
+        "start_a_ns": 259925665940900,
+        "receive_b_ns": 759738635752448,
+        "respond_b_ns": 759738635776263,
+        "ack_a_ns": 259925739784100,
+        "midpoint_a_ns": 259925702862500,
+        "offset_b_minus_a_ns": 499812932901855.5,
+        "network_rtt_ns": 73819385
+      },
+      {
+        "start_a_ns": 259925739835800,
+        "receive_b_ns": 759738684626932,
+        "respond_b_ns": 759738684651858,
+        "ack_a_ns": 259925782611500,
+        "midpoint_a_ns": 259925761223650,
+        "offset_b_minus_a_ns": 499812923415745.0,
+        "network_rtt_ns": 42750774
+      },
+      {
+        "start_a_ns": 259925782687500,
+        "receive_b_ns": 759738737164056,
+        "respond_b_ns": 759738737190723,
+        "ack_a_ns": 259925834202500,
+        "midpoint_a_ns": 259925808445000,
+        "offset_b_minus_a_ns": 499812928732389.5,
+        "network_rtt_ns": 51488333
+      }
+    ]
+  }
+]

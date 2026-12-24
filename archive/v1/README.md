@@ -22,4 +22,4 @@
 | `results/perf_audit_overhead.json` + `perf_run/` | Cross-Lock 审计 token / 延迟开销 |
 | `latex/` | 5 张论文表格（`.tex` + `.pdf`） |
 
-> 数据可由主仓库 [`ATTP/test/benchmark`](https://github.com/violet0630/ATTP) 的代码重建，详见上级 README [§5 数据来源与重建](../README.md#5-数据来源与重建)。
+> 数据可由主仓库 [`ATTP/test/benchmark`](https://github.com/invictus-z/ATTP) 的代码重建，详见上级 README [§4 数据来源与重建](../README.md#4-数据来源与重建)。

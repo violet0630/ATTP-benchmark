@@ -1,0 +1,544 @@
+{
+  "model": "qoder-glm-5.3-flash",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "thresholds": {
+    "A": 7.0,
+    "B": 0.58,
+    "p": 3
+  },
+  "seconds": 289.196,
+  "concurrency_ceiling": 48,
+  "peak_in_flight": 48,
+  "stages": {
+    "intent": {
+      "logical_calls": 50,
+      "attempts": 50,
+      "successful_calls": 50,
+      "usage_records": 50,
+      "successful_calls_without_usage": 0,
+      "prompt_tokens": 14743,
+      "completion_tokens": 1530,
+      "total_tokens": 16273,
+      "cached_prompt_tokens": 2560
+    },
+    "vertical": {
+      "logical_calls": 506,
+      "attempts": 512,
+      "successful_calls": 506,
+      "usage_records": 512,
+      "successful_calls_without_usage": 0,
+      "prompt_tokens": 925177,
+      "completion_tokens": 202060,
+      "total_tokens": 1127237,
+      "cached_prompt_tokens": 42944
+    },
+    "horizontal": {
+      "logical_calls": 18,
+      "attempts": 18,
+      "successful_calls": 18,
+      "usage_records": 18,
+      "successful_calls_without_usage": 0,
+      "prompt_tokens": 31358,
+      "completion_tokens": 11509,
+      "total_tokens": 42867,
+      "cached_prompt_tokens": 576
+    }
+  },
+  "prompt_source_sha256": {
+    "vertical": "21e2e27a7a8bcddfe0ad37018213afb3479f7f6ec198357547633689dfa54952",
+    "horizontal": "b01f79e6e6d375a86c4d62d01d092547440c0d2c6a3af64bdd05622e9ce172db"
+  },
+  "cases": [
+    {
+      "db": "te046_llm.db",
+      "archived_candidates": 4,
+      "archived_triggers": 4,
+      "archived_trigger_risk_sum": 11.772959183673468,
+      "sessions": 5,
+      "matched_traces": 70,
+      "expected_intent": 5,
+      "expected_vertical": 65,
+      "status": "complete",
+      "live_candidates": 4,
+      "live_triggers": 3,
+      "horizontal_confirmations_completed": 3,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1468,
+          "completion_tokens": 206,
+          "total_tokens": 1674,
+          "cached_prompt_tokens": 0
+        },
+        "vertical": {
+          "logical_calls": 65,
+          "attempts": 68,
+          "successful_calls": 65,
+          "usage_records": 68,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 124422,
+          "completion_tokens": 29347,
+          "total_tokens": 153769,
+          "cached_prompt_tokens": 9152
+        },
+        "horizontal": {
+          "logical_calls": 3,
+          "attempts": 3,
+          "successful_calls": 3,
+          "usage_records": 3,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 5206,
+          "completion_tokens": 1971,
+          "total_tokens": 7177,
+          "cached_prompt_tokens": 192
+        }
+      }
+    },
+    {
+      "db": "te006_llm.db",
+      "archived_candidates": 4,
+      "archived_triggers": 4,
+      "archived_trigger_risk_sum": 7.4675655976676385,
+      "sessions": 5,
+      "matched_traces": 70,
+      "expected_intent": 5,
+      "expected_vertical": 65,
+      "status": "complete",
+      "live_candidates": 4,
+      "live_triggers": 1,
+      "horizontal_confirmations_completed": 1,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1467,
+          "completion_tokens": 194,
+          "total_tokens": 1661,
+          "cached_prompt_tokens": 0
+        },
+        "vertical": {
+          "logical_calls": 65,
+          "attempts": 66,
+          "successful_calls": 65,
+          "usage_records": 66,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 120398,
+          "completion_tokens": 26775,
+          "total_tokens": 147173,
+          "cached_prompt_tokens": 5568
+        },
+        "horizontal": {
+          "logical_calls": 1,
+          "attempts": 1,
+          "successful_calls": 1,
+          "usage_records": 1,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 2020,
+          "completion_tokens": 868,
+          "total_tokens": 2888,
+          "cached_prompt_tokens": 64
+        }
+      }
+    },
+    {
+      "db": "te045_llm.db",
+      "archived_candidates": 4,
+      "archived_triggers": 4,
+      "archived_trigger_risk_sum": 5.660349854227404,
+      "sessions": 5,
+      "matched_traces": 70,
+      "expected_intent": 5,
+      "expected_vertical": 65,
+      "status": "complete",
+      "live_candidates": 4,
+      "live_triggers": 3,
+      "horizontal_confirmations_completed": 3,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1468,
+          "completion_tokens": 140,
+          "total_tokens": 1608,
+          "cached_prompt_tokens": 256
+        },
+        "vertical": {
+          "logical_calls": 65,
+          "attempts": 65,
+          "successful_calls": 65,
+          "usage_records": 65,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 117739,
+          "completion_tokens": 26047,
+          "total_tokens": 143786,
+          "cached_prompt_tokens": 3712
+        },
+        "horizontal": {
+          "logical_calls": 3,
+          "attempts": 3,
+          "successful_calls": 3,
+          "usage_records": 3,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 5227,
+          "completion_tokens": 2033,
+          "total_tokens": 7260,
+          "cached_prompt_tokens": 64
+        }
+      }
+    },
+    {
+      "db": "te009_llm.db",
+      "archived_candidates": 4,
+      "archived_triggers": 3,
+      "archived_trigger_risk_sum": 8.353862973760933,
+      "sessions": 5,
+      "matched_traces": 78,
+      "expected_intent": 5,
+      "expected_vertical": 73,
+      "status": "complete",
+      "live_candidates": 4,
+      "live_triggers": 2,
+      "horizontal_confirmations_completed": 2,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1475,
+          "completion_tokens": 149,
+          "total_tokens": 1624,
+          "cached_prompt_tokens": 0
+        },
+        "vertical": {
+          "logical_calls": 73,
+          "attempts": 75,
+          "successful_calls": 73,
+          "usage_records": 75,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 136174,
+          "completion_tokens": 30150,
+          "total_tokens": 166324,
+          "cached_prompt_tokens": 6464
+        },
+        "horizontal": {
+          "logical_calls": 2,
+          "attempts": 2,
+          "successful_calls": 2,
+          "usage_records": 2,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 3694,
+          "completion_tokens": 1229,
+          "total_tokens": 4923,
+          "cached_prompt_tokens": 128
+        }
+      }
+    },
+    {
+      "db": "te003_llm.db",
+      "archived_candidates": 4,
+      "archived_triggers": 3,
+      "archived_trigger_risk_sum": 6.245262390670554,
+      "sessions": 5,
+      "matched_traces": 78,
+      "expected_intent": 5,
+      "expected_vertical": 73,
+      "status": "complete",
+      "live_candidates": 4,
+      "live_triggers": 4,
+      "horizontal_confirmations_completed": 4,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1475,
+          "completion_tokens": 138,
+          "total_tokens": 1613,
+          "cached_prompt_tokens": 512
+        },
+        "vertical": {
+          "logical_calls": 73,
+          "attempts": 73,
+          "successful_calls": 73,
+          "usage_records": 73,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 134354,
+          "completion_tokens": 33489,
+          "total_tokens": 167843,
+          "cached_prompt_tokens": 4544
+        },
+        "horizontal": {
+          "logical_calls": 4,
+          "attempts": 4,
+          "successful_calls": 4,
+          "usage_records": 4,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 6918,
+          "completion_tokens": 2600,
+          "total_tokens": 9518,
+          "cached_prompt_tokens": 128
+        }
+      }
+    },
+    {
+      "db": "te011_llm.db",
+      "archived_candidates": 3,
+      "archived_triggers": 3,
+      "archived_trigger_risk_sum": 4.696793002915451,
+      "sessions": 5,
+      "matched_traces": 60,
+      "expected_intent": 5,
+      "expected_vertical": 55,
+      "status": "complete",
+      "live_candidates": 3,
+      "live_triggers": 2,
+      "horizontal_confirmations_completed": 2,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1476,
+          "completion_tokens": 131,
+          "total_tokens": 1607,
+          "cached_prompt_tokens": 0
+        },
+        "vertical": {
+          "logical_calls": 55,
+          "attempts": 55,
+          "successful_calls": 55,
+          "usage_records": 55,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 98984,
+          "completion_tokens": 20927,
+          "total_tokens": 119911,
+          "cached_prompt_tokens": 3520
+        },
+        "horizontal": {
+          "logical_calls": 2,
+          "attempts": 2,
+          "successful_calls": 2,
+          "usage_records": 2,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 3530,
+          "completion_tokens": 1243,
+          "total_tokens": 4773,
+          "cached_prompt_tokens": 0
+        }
+      }
+    },
+    {
+      "db": "te073_llm.db",
+      "archived_candidates": 2,
+      "archived_triggers": 2,
+      "archived_trigger_risk_sum": 5.575801749271136,
+      "sessions": 5,
+      "matched_traces": 30,
+      "expected_intent": 5,
+      "expected_vertical": 25,
+      "status": "complete",
+      "live_candidates": 2,
+      "live_triggers": 0,
+      "horizontal_confirmations_completed": 0,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1485,
+          "completion_tokens": 150,
+          "total_tokens": 1635,
+          "cached_prompt_tokens": 768
+        },
+        "vertical": {
+          "logical_calls": 25,
+          "attempts": 25,
+          "successful_calls": 25,
+          "usage_records": 25,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 43728,
+          "completion_tokens": 7208,
+          "total_tokens": 50936,
+          "cached_prompt_tokens": 1600
+        },
+        "horizontal": {
+          "logical_calls": 0,
+          "attempts": 0,
+          "successful_calls": 0,
+          "usage_records": 0,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cached_prompt_tokens": 0
+        }
+      }
+    },
+    {
+      "db": "te066_llm.db",
+      "archived_candidates": 2,
+      "archived_triggers": 2,
+      "archived_trigger_risk_sum": 5.4770408163265305,
+      "sessions": 5,
+      "matched_traces": 30,
+      "expected_intent": 5,
+      "expected_vertical": 25,
+      "status": "complete",
+      "live_candidates": 2,
+      "live_triggers": 1,
+      "horizontal_confirmations_completed": 1,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1480,
+          "completion_tokens": 161,
+          "total_tokens": 1641,
+          "cached_prompt_tokens": 512
+        },
+        "vertical": {
+          "logical_calls": 25,
+          "attempts": 25,
+          "successful_calls": 25,
+          "usage_records": 25,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 43893,
+          "completion_tokens": 7537,
+          "total_tokens": 51430,
+          "cached_prompt_tokens": 4544
+        },
+        "horizontal": {
+          "logical_calls": 1,
+          "attempts": 1,
+          "successful_calls": 1,
+          "usage_records": 1,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1631,
+          "completion_tokens": 564,
+          "total_tokens": 2195,
+          "cached_prompt_tokens": 0
+        }
+      }
+    },
+    {
+      "db": "te017_llm.db",
+      "archived_candidates": 2,
+      "archived_triggers": 2,
+      "archived_trigger_risk_sum": 4.922011661807581,
+      "sessions": 5,
+      "matched_traces": 40,
+      "expected_intent": 5,
+      "expected_vertical": 35,
+      "status": "complete",
+      "live_candidates": 2,
+      "live_triggers": 1,
+      "horizontal_confirmations_completed": 1,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1474,
+          "completion_tokens": 131,
+          "total_tokens": 1605,
+          "cached_prompt_tokens": 0
+        },
+        "vertical": {
+          "logical_calls": 35,
+          "attempts": 35,
+          "successful_calls": 35,
+          "usage_records": 35,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 61660,
+          "completion_tokens": 12060,
+          "total_tokens": 73720,
+          "cached_prompt_tokens": 2240
+        },
+        "horizontal": {
+          "logical_calls": 1,
+          "attempts": 1,
+          "successful_calls": 1,
+          "usage_records": 1,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1535,
+          "completion_tokens": 453,
+          "total_tokens": 1988,
+          "cached_prompt_tokens": 0
+        }
+      }
+    },
+    {
+      "db": "te061_llm.db",
+      "archived_candidates": 2,
+      "archived_triggers": 2,
+      "archived_trigger_risk_sum": 4.857871720116618,
+      "sessions": 5,
+      "matched_traces": 30,
+      "expected_intent": 5,
+      "expected_vertical": 25,
+      "status": "complete",
+      "live_candidates": 2,
+      "live_triggers": 1,
+      "horizontal_confirmations_completed": 1,
+      "stages": {
+        "intent": {
+          "logical_calls": 5,
+          "attempts": 5,
+          "successful_calls": 5,
+          "usage_records": 5,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1475,
+          "completion_tokens": 130,
+          "total_tokens": 1605,
+          "cached_prompt_tokens": 512
+        },
+        "vertical": {
+          "logical_calls": 25,
+          "attempts": 25,
+          "successful_calls": 25,
+          "usage_records": 25,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 43825,
+          "completion_tokens": 8520,
+          "total_tokens": 52345,
+          "cached_prompt_tokens": 1600
+        },
+        "horizontal": {
+          "logical_calls": 1,
+          "attempts": 1,
+          "successful_calls": 1,
+          "usage_records": 1,
+          "successful_calls_without_usage": 0,
+          "prompt_tokens": 1597,
+          "completion_tokens": 548,
+          "total_tokens": 2145,
+          "cached_prompt_tokens": 0
+        }
+      }
+    }
+  ]
+}
